@@ -1,0 +1,20 @@
+[
+  {
+    "id": "e1",
+    "title": "Semana de Tecnologia Educacional",
+    "date": "2025-12-10",
+    "type": "Workshop",
+    "location": "Auditório Central",
+    "image": "https://picsum.photos/seed/tech/1200/600",
+    "excerpt": "Oficinas práticas sobre ferramentas digitais para educação."
+  },
+  {
+    "id": "e2",
+    "title": "Festival de Música Comunitária",
+    "date": "2025-11-22",
+    "type": "Cultural",
+    "location": "Praça da Cultura",
+    "image": "https://picsum.photos/seed/music/1200/600",
+    "excerpt": "Apresentações de artistas locais e rodas de conversa."
+  }
+]
